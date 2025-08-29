@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Forge Fitness | Premium Gym & Training Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .heading-font {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .fitness-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background: rgba(0, 0, 0, 0.95);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 sticky-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-red-600 heading-font flex items-center">
+                        <span class="text-3xl">🔥</span>
+                        <span class="ml-2">IRON FORGE</span>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Home</a>
+                    <a href="#classes" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Classes</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Pricing</a>
+                    <a href="#trainers" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Trainers</a>
+                    <a href="#facility" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Facility</a>
+                    <a href="#contact" class="text-gray-300 hover:text-red-500 transition-colors font-medium">Contact</a>
+                </div>
+
+                <button class="md:hidden text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 md:pt-40 md:pb-32 bg-gradient-to-br from-gray-800 to-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-7xl font-bold text-white heading-font leading-tight">
+                        Forge Your <span class="text-red-500">Best</span> Self
+                    </h1>
+                    <p class="text-xl text-gray-300 mt-6 leading-relaxed">
+                        Transform your body, transform your life. Premium fitness training with state-of-the-art equipment and expert coaches.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-6">
+                        <button class="bg-red-600 hover:bg-red-700 text-white px-10 py-4 rounded-lg font-semibold transition-colors shadow-lg pulse-animation">
+                            Start Free Trial
+                        </button>
+                        <button class="border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white px-10 py-4 rounded-lg font-semibold transition-colors">
+                            Tour Our Facility
+                        </button>
+                    </div>
+                    <div class="mt-12 flex items-center space-x-8">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white font-bold">24/7</span>
+                            </div>
+                            <span class="text-gray-300">Access</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white font-bold">50+</span>
+                            </div>
+                            <span class="text-gray-300">Classes Weekly</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white font-bold">10</span>
+                            </div>
+                            <span class="text-gray-300">Expert Trainers</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl transform rotate-2">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55a5f63b-d368-442e-b65a-27be7668dc9f.png" alt="Modern gym facility with professional weight equipment and motivated athletes training" class="w-full h-auto" onerror="this.style.display='none'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-red-600 rounded-full opacity-20"></div>
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-red-600 rounded-full opacity-20"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white heading-font">Why Choose Iron Forge?</h2>
+                <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+                    Experience fitness redefined with our comprehensive approach to health and wellness
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-2xl bg-gray-700 hover:bg-red-600 transition-colors duration-300">
+                    <div class="w-20 h-20 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">24/7 Access</h3>
+                    <p class="text-gray-300">Train whenever it fits your schedule with our round-the-clock facility access.</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl bg-gray-700 hover:bg-red-600 transition-colors duration-300">
+                    <div class="w-20 h-20 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">Expert Trainers</h3>
+                    <p class="text-gray-300">Certified professionals dedicated to helping you achieve your fitness goals.</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl bg-gray-700 hover:bg-red-600 transition-colors duration-300">
+                    <div class="w-20 h-20 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">Community Support</h3>
+                    <p class="text-gray-300">Join a motivating community that celebrates every milestone together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white heading-font">Our Fitness Classes</h2>
+                <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+                    Diverse range of classes to challenge your body and mind
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-800 rounded-xl overflow-hidden fitness-card transition-all duration-300">
+                    <div class="relative h-48">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b7c93565-598b-47a9-a129-1e67c3f31ddd.png" alt="High-intensity interval training class with group of people doing burpees and kettlebell swings" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                        <div class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            HIIT
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">High-Intensity Training</h3>
+                        <p class="text-gray-300 text-sm mb-4">Maximize fat burn and build endurance with intense intervals.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-500 font-semibold">60 mins</span>
+                            <span class="text-gray-400">🔥 High Energy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden fitness-card transition-all duration-300">
+                    <div class="relative h-48">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/34bd2429-6633-428f-b7db-5c60a96e88d3.png" alt="Yoga class in session with participants in various poses in a tranquil studio setting" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                        <div class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            YOGA
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Power Yoga</h3>
+                        <p class="text-gray-300 text-sm mb-4">Build strength and flexibility while finding inner peace.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-500 font-semibold">75 mins</span>
+                            <span class="text-gray-400">🧘‍♀️ Mindful</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden fitness-card transition-all duration-300">
+                    <div class="relative h-48">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2e985ea3-1d67-48f9-9909-ae303d70ad92.png" alt="Group cycling class with participants on stationary bikes in dark room with energetic lighting" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            CYCLE
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Spin Cycling</h3>
+                        <p class="text-gray-300 text-sm mb-4">Cardio-intensive cycling classes with motivating music.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-500 font-semibold">45 mins</span>
+                            <span class="text-gray-400">🚴‍♂️ Cardio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden fitness-card transition-all duration-300">
+                    <div class="relative h-48">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c1f5c419-6572-4b6c-a8af-311f24ee9f45.png" alt="Strength training class with participants lifting weights and using resistance equipment" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                        <div class="absolute top-4 left-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            STRENGTH
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Strength & Conditioning</h3>
+                        <p class="text-gray-300 text-sm mb-4">Build muscle and improve overall physical performance.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-500 font-semibold">50 mins</span>
+                            <span class="text-gray-400">💪 Power</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 gradient-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white heading-font">Membership Plans</h2>
+                <p class="text-gray-100 mt-4 max-w-2xl mx-auto">
+                    Choose the plan that fits your fitness journey
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white rounded-2xl p-8 text-center fitness-card">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Basic</h3>
+                    <div class="text-4xl font-bold text-red-600 mb-6">$49<span class="text-lg text-gray-600">/mo</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="text-gray-600">24/7 Gym Access</li>
+                        <li class="text-gray-600">Free Fitness Assessment</li>
+                        <li class="text-gray-600">Locker Room Access</li>
+                        <li class="text-gray-400 line-through">Group Classes</li>
+                        <li class="text-gray-400 line-through">Personal Training</li>
+                    </ul>
+                    <button class="w-full bg-gray-800 hover:bg-red-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Get Started
+                    </button>
+                </div>
+
+                <div class="bg-red-600 rounded-2xl p-8 text-center fitness-card transform scale-105 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-red-600 px-4 py-1 rounded-full text-sm font-semibold">
+                        MOST POPULAR
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Premium</h3>
+                    <div class="text-4xl font-bold text-white mb-6">$79<span class="text-lg text-red-200">/mo</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="text-white">24/7 Gym Access</li>
+                        <li class="text-white">All Group Classes</li>
+                        <li class="text-white">Premium Locker Rooms</li>
+                        <li class="text-white">2 Personal Training Sessions</li>
+                        <li class="text-white">Nutrition Consultation</li>
+                    </ul>
+                    <button class="w-full bg-white hover:bg-gray-100 text-red-600 py-3 rounded-lg font-semibold transition-colors">
+                        Get Started
+                    </button>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 text-center fitness-card">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Elite</h3>
+                    <div class="text-4xl font-bold text-red-600 mb-6">$129<span class="text-lg text-gray-600">/mo</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="text-gray-600">24/7 Gym Access</li>
+                        <li class="text-gray-600">Unlimited Classes</li>
+                        <li class="text-gray-600">VIP Locker Rooms</li>
+                        <li class="text-gray-600">8 Personal Training Sessions</li>
+                        <li class="text-gray-600">Custom Nutrition Plan</li>
+                    </ul>
+                    <button class="w-full bg-gray-800 hover:bg-red-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white heading-font">Meet Our Trainers</h2>
+                <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+                    Certified professionals dedicated to your success
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-red-600">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b636a7e-238f-40fb-8bbe-264d438e409e.png" alt="Professional fitness trainer demonstrating proper squat form with perfect technique" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Marcus Johnson</h3>
+                    <p class="text-red-500 mb-2">Strength & Conditioning</p>
+                    <p class="text-gray-300 text-sm">12+ years experience in athletic performance training</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-red-600">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3496e008-451a-48c9-aa1d-135f64e69f4d.png" alt="Female yoga instructor demonstrating advanced pose with perfect alignment and grace" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Sarah Chen</h3>
+                    <p class="text-red-500 mb-2">Yoga & Flexibility</p>
+                    <p class="text-gray-300 text-sm">RYT-500 certified with focus on therapeutic yoga</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-red-600">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/826ac03b-5fa0-4650-9c16-fb08f824284e.png" alt="Energetic HIIT coach motivating class with high energy and perfect demonstration" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Mike Rodriguez</h3>
+                    <p class="text-red-500 mb-2">HIIT & Cardio</p>
+                   
